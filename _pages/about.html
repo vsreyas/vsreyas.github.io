@@ -69,19 +69,6 @@ redirect_from:
   }
 }
 
-.particle-hero {
-  position: relative;
-  width: 100%;
-  height: 48px;
-  margin-bottom: 1.8em;
-  overflow: hidden;
-}
-.particle-hero canvas {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
 .visitor-garden {
   margin-top: 2.5em;
   padding-top: 1.5em;
@@ -113,35 +100,24 @@ redirect_from:
 
 </style>
 
-<div class="particle-hero">
-  <canvas id="particle-canvas"></canvas>
-</div>
-
 <div class="about-content">
-<p>I have been working in robotics for more than 5 years now and have touched almost everything from rovers to autonomous cars to now robotic arms and humanoids! I am interested in building intelligent systems that can co-exist and meaningfully collaborate with humans.</p>
+<p>Humans learn new physical skills quickly: we reuse prior experience, infer structure from a small number of examples, try things, recover from mistakes, and improve through interaction. I am interested in how to build robot agents that learn in a similarly resourceful way.</p>
 
-<p>Currently, I am doing my Masters from <strong>Carnegie Mellon University</strong> in Robotics, collaborating with <a href="https://laszlojeni.com/">Prof. Laszlo Jeni</a> and <a href="https://msimchowitz.github.io/">Prof. Max Simchowitz</a>, and we're working on flow-based VLA policies for dexterous manipulation and learning skills from human videos.</p>
+<p>I am a first-year Master's student in Robotics at <strong>Carnegie Mellon University</strong>, advised by <a href="https://msimchowitz.github.io/">Prof. Max Simchowitz</a> and <a href="https://aviralkumar2907.github.io/">Prof. Aviral Kumar</a>. My research is at the intersection of reinforcement learning, generative modeling, and representation learning. I am especially interested in how large pretrained robot policies and world models can become adaptive systems: not just models that imitate or predict, but agents that can plan, assign credit, correct their behavior, and improve after deployment.</p>
 
-<p>Before this, I spent two beautiful years in Japan soul-searching and working with <strong><a href="https://global.honda/jp/RandD/hgsc/">Honda's RnD lab</a></strong> in Tokyo on vision perception and Visual SLAM pipelines for AVs in unstructured environments. For many such projects, I had the luck of collaborating with <a href="https://ayoungk.github.io/">Prof. Ayoung Kim</a> (Seoul National University) and <a href="https://rl.uni-freiburg.de/people/valada">Prof. Abhinav Valada</a> (University of Freiburg).</p>
+<p>The questions I currently care about are: What structure in pretrained robot policies makes adaptation possible? How much task information is really needed before autonomous learning can take over? How should value functions be designed for long-horizon, compositional behavior? And how can agents adapt when deployment exposes states, failures, and task variations that were not covered in their training data? I am drawn to problems where representation learning, generative modeling, reinforcement learning, and control cannot be separated cleanly, because real agents need all of them to work together.</p>
 
-<p>I've also worked with research labs across academia and industry, including <strong><a href="https://patents.google.com/patent/US20240292046A1/en">Adobe Research</a></strong> (resulting in a US patent), and collaborators at <strong><a href="https://sentic.net/team/">NTU's Sentic Lab</a></strong> with <a href="https://sentic.net/erikcambria/">Prof. Erik Cambria</a> on projects spanning AI, cognition, and healthcare.</p>
+<p>Before CMU, I studied at <strong>IIT Kharagpur</strong>, where I built a broad foundation across mathematics, software, and robotics. At the <a href="https://agv.iitkgp.ac.in/">Autonomous Ground Vehicle Research Group</a>, I worked on SLAM and RL pipelines for F1TENTH autonomous cars, and later led the 25-member team as Executive Head. I also worked with Prof. Aritra Hazra on offline and meta-RL, and with <a href="https://www.cse.iitm.ac.in/~ravi/">Prof. Balaraman Ravindran</a> at <strong>IIT Madras</strong> on sim-to-real transfer. Those years made me a full-stack builder: I learned to care not only about the algorithm, but also about the code, the sensor pipeline, the robot, the experiment, and whether the system actually works under pressure.</p>
 
-<p>I did my undergrad from <strong>IIT Bombay</strong> in Computer Science &amp; Engineering and was advised by <a href="https://abir-de.github.io/">Prof. Abir De</a> and <a href="https://www.chem.iitb.ac.in/facultyuserview/r-b-sunoj">Prof. Sunoj Raghavan</a>.</p>
+<p>I have also been fortunate to work on research that connects modern learning systems to real embodied problems. At CMU's Robotics Institute, I worked with Yufei Wang, <a href="https://davheld.github.io/">Prof. David Held</a>, and <a href="https://zackory.com/">Prof. Zackory Erickson</a> on learning rewards from preferences for real-world assistive manipulation. I collaborated with <a href="https://sherryy.github.io/">Prof. Sherry Yang</a> and <a href="https://bo-dai.github.io/">Prof. Bo Dai</a> on self-improving video generation for planning and control.</p>
 
-<p>Alongside research, I spent a ridiculous amount of nights in the labs of the <a href="https://iitbmartian.github.io/">Mars Rover Team</a>. Some of this resulted in recognition from international rover competitions but mostly equipped me with the ability to pull insane all-nighters. For all the research, I love seeing things actually work, which is probably why hardware keeps pulling me back.</p>
-
-<p>Eventually, I would love to start my own company. My first shot at it was <strong>FeMeal</strong>, a venture that helped women combat PCOS and rallied serious community support. The startup bug hasn't left since.</p>
-
-<p>I <a href="/blogs/">write</a> stores, sometimes relatable, sometimes useful, but mostly stories that touch my heart with the hope to touch yours. I also have a hobby to collect books and sometime I tend to <a href="/books/">read</a> from my collection :) I love to (solo) <a href="/travels/">travel</a> as well.</p>
-
-<p>You could find people I am connected to <a href="/network/">here</a>. And, I keep my DMs open for curious conversations, good collaborations and building ideas!</p>
+<p>I am drawn to research where careful scientific experimentation changes what we believe about learning systems, and where those insights lead to better algorithms for agents that must act in the real world. Outside research, I spend time with films, tennis, debating, games, books, and Carnatic/Tamil music.</p>
 
 <div class="logo-row">
   <img src="/images/logos/cmu.png" alt="Carnegie Mellon University">
-  <img src="/images/logos/honda.png" alt="Honda RnD">
-  <img src="/images/logos/adobe.png" alt="Adobe Research">
-  <img src="/images/logos/iitb.png" alt="IIT Bombay">
-  <img src="/images/logos/ntu.png" alt="NTU">
+  <img src="/images/logos/iitkgp.png" alt="IIT Kharagpur">
+  <img src="/images/logos/deepmind.png" alt="Google DeepMind">
+  <img src="/images/logos/iitm.png" alt="IIT Madras">
 </div>
 </div>
 
@@ -153,8 +129,8 @@ redirect_from:
 <script>
 (function() {
   var MAX_TREES  = 200;
-  var VISITED_KEY = 'panda_garden_v2';
-  var NS = 'pandaliza-github-io';
+  var VISITED_KEY = 'sreyas_garden_v2';
+  var NS = 'vsreyas-github-io';
   var KEY = 'garden-v2';
 
   function lcg(n) {
@@ -224,141 +200,6 @@ redirect_from:
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
-})();
-</script>
-
-<script>
-(function() {
-  var canvas = document.getElementById('particle-canvas');
-  if (!canvas) return;
-  var ctx = canvas.getContext('2d');
-  var dpr = window.devicePixelRatio || 1;
-  var container = canvas.parentElement;
-  var W, H;
-  var particles = [];
-  var targets = [];
-  var TEXT = 'hi, i\'m liza';
-  var FONT = '600 26px "IBM Plex Mono", monospace';
-  var DOT_RADIUS = 1.4;
-  var SETTLED_THRESHOLD = 0.3;
-  var EASE = 0.045;
-  var SCATTER_RANGE = 600;
-  var settled = false;
-
-  function resize() {
-    W = container.clientWidth;
-    H = container.clientHeight;
-    canvas.width = W * dpr;
-    canvas.height = H * dpr;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  }
-
-  function sampleText() {
-    var offscreen = document.createElement('canvas');
-    offscreen.width = W * 2;
-    offscreen.height = H * 2;
-    var oc = offscreen.getContext('2d');
-    oc.font = FONT;
-    oc.fillStyle = '#000';
-    oc.textBaseline = 'middle';
-    oc.textAlign = 'center';
-    oc.fillText(TEXT, W, H);
-    var imageData = oc.getImageData(0, 0, W * 2, H * 2);
-    var points = [];
-    var step = 3;
-    for (var y = 0; y < imageData.height; y += step) {
-      for (var x = 0; x < imageData.width; x += step) {
-        var alpha = imageData.data[(y * imageData.width + x) * 4 + 3];
-        if (alpha > 128) {
-          points.push({ x: x / 2, y: y / 2 });
-        }
-      }
-    }
-    return points;
-  }
-
-  function init() {
-    resize();
-    targets = sampleText();
-    particles = [];
-    settled = false;
-    for (var i = 0; i < targets.length; i++) {
-      var angle = Math.random() * Math.PI * 2;
-      var dist = SCATTER_RANGE + Math.random() * SCATTER_RANGE;
-      particles.push({
-        x: targets[i].x + Math.cos(angle) * dist,
-        y: targets[i].y + Math.sin(angle) * dist,
-        tx: targets[i].x,
-        ty: targets[i].y,
-        vx: 0,
-        vy: 0,
-        delay: Math.random() * 30
-      });
-    }
-  }
-
-  var frame = 0;
-  function animate() {
-    ctx.clearRect(0, 0, W, H);
-    var allSettled = true;
-    frame++;
-    for (var i = 0; i < particles.length; i++) {
-      var p = particles[i];
-      if (frame < p.delay) {
-        allSettled = false;
-        ctx.fillStyle = 'rgba(17,17,16,' + (0.15 + Math.random() * 0.15) + ')';
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, DOT_RADIUS * 0.7, 0, Math.PI * 2);
-        ctx.fill();
-        continue;
-      }
-      var dx = p.tx - p.x;
-      var dy = p.ty - p.y;
-      p.vx += dx * EASE;
-      p.vy += dy * EASE;
-      p.vx *= 0.88;
-      p.vy *= 0.88;
-      p.x += p.vx;
-      p.y += p.vy;
-      var dist = Math.sqrt(dx * dx + dy * dy);
-      if (dist > SETTLED_THRESHOLD) allSettled = false;
-      var alpha = settled ? 0.92 : Math.min(0.92, 0.3 + (1 - dist / SCATTER_RANGE) * 0.62);
-      ctx.fillStyle = 'rgba(17,17,16,' + alpha + ')';
-      ctx.beginPath();
-      ctx.arc(p.x, p.y, DOT_RADIUS, 0, Math.PI * 2);
-      ctx.fill();
-    }
-    if (allSettled && !settled) {
-      settled = true;
-      for (var j = 0; j < particles.length; j++) {
-        particles[j].x = particles[j].tx;
-        particles[j].y = particles[j].ty;
-      }
-    }
-    if (!settled) {
-      requestAnimationFrame(animate);
-    } else {
-      ctx.clearRect(0, 0, W, H);
-      for (var k = 0; k < particles.length; k++) {
-        ctx.fillStyle = 'rgba(17,17,16,0.92)';
-        ctx.beginPath();
-        ctx.arc(particles[k].tx, particles[k].ty, DOT_RADIUS, 0, Math.PI * 2);
-        ctx.fill();
-      }
-    }
-  }
-
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(function() { init(); animate(); });
-  } else {
-    window.addEventListener('load', function() { init(); animate(); });
-  }
-
-  var resizeTimer;
-  window.addEventListener('resize', function() {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(function() { init(); animate(); }, 200);
-  });
 })();
 </script>
 

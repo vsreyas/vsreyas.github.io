@@ -8,26 +8,5 @@ main:
   - title: "Publications"
     url: /publications/
 
-  - title: "Talks"
-    url: /talks/
-
   - title: "Teaching"
     url: /teaching/
-
-  - title: "Blogs"
-    url: /blogs/
-
-  - title: "Books"
-    url: /books/
-
-  - title: "Travels"
-    url: /travels/
-
-  - title: "Network"
-    url: /network/
-
-  - title: "Glimpse"
-    url: /portfolio/
-
-  - title: "CV"
-    url: /assets/liza-dahiya-resume.pdf
